@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=taanveer22"><img src="https://www.gitskins.com/api/section/hero?username=taanveer22&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F125088986%3Fu%3Dee2e82a0ff2654b9f9181e184929fb2049391008%26v%3D4" alt="taanveer22 hero visual" /></a>
 </p>
 
-<p align="center"><b>Md. Taanveer Islam</b> · Frontend or full-stack engineer<br/><sub>Full Stack Web Developer &amp; Linux System Administrator</sub></p>
+<p align="center"><b>Md. Taanveer Islam</b> · <br/><sub>Full Stack Web Developer &amp; Linux System Administrator</sub></p>
 
 <p align="center"><a href="https://github.com/taanveer22">GitHub</a> · <a href="https://www.flamehash.com/">Website</a> · <a href="https://x.com/taanveer_22">X</a></p>
 
