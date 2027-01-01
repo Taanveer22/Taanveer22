@@ -1,66 +1,57 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Md. Taanveer Islam</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=taanveer22"><img src="https://www.gitskins.com/api/section/hero?username=taanveer22&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F125088986%3Fu%3Dee2e82a0ff2654b9f9181e184929fb2049391008%26v%3D4" alt="taanveer22 hero visual" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=taanveer22"><img src="https://www.gitskins.com/api/section/stats?username=taanveer22&theme=github-dark&mode=dark" alt="taanveer22's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=taanveer22&theme=nightowl&hide_border=true&cache_seconds=86400" alt="taanveer22's GitHub Streak" width="49%" />
 </p>
 
-<p align="center"><b>Md. Taanveer Islam</b> <br/><sub>Full Stack Web Developer &amp; Linux System Administrator</sub></p>
-
-<p align="center"><a href="https://github.com/taanveer22">GitHub</a> · <a href="https://www.flamehash.com/">Website</a> · <a href="https://x.com/taanveer_22">X</a></p>
-
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
-
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=taanveer22&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F125088986%3Fu%3Dee2e82a0ff2654b9f9181e184929fb2049391008%26v%3D4" alt="taanveer22 projects visual" />
+  <img src="https://www.gitskins.com/api/section/stack?username=taanveer22&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=taanveer22&theme=github-dark&mode=dark" alt="Md. Taanveer Islam's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=taanveer22&theme=github-dark&mode=dark" alt="taanveer22's Activity Graph" />
 </p>
 
-- [Taanveer22](https://github.com/Taanveer22/Taanveer22) · ★ 3 — I am a Full Stack Web Developer &amp; Linux System Adminstrator . I am proficient in JavaScript and Type
-- [lab7-it-agency-client](https://github.com/Taanveer22/lab7-it-agency-client) · ★ 2
-- [flamehash-it-client](https://github.com/Taanveer22/flamehash-it-client) · ★ 2
-- [flamehash-it-server](https://github.com/Taanveer22/flamehash-it-server) · ★ 2
-- [lab7-it-agency-server](https://github.com/Taanveer22/lab7-it-agency-server) · ★ 2
-- [bring-back-neymar](https://github.com/Taanveer22/bring-back-neymar) · ★ 1
+## 🛠️ Languages & Tools
 
-</details>
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=taanveer22&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F125088986%3Fu%3Dee2e82a0ff2654b9f9181e184929fb2049391008%26v%3D4" alt="taanveer22 stack visual" />
-</p>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-</details>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<b>294</b> public repositories, <b>21</b> stars, <b>806</b> contributions in the last year, a longest streak of <b>15</b> days and <b>682</b> followers.
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=taanveer22&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F125088986%3Fu%3Dee2e82a0ff2654b9f9181e184929fb2049391008%26v%3D4" alt="taanveer22 stats visual" />
-</p>
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=taanveer22&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=taanveer22&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=taanveer22&theme=github-dark&mode=dark" />
+</picture>
 
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
+<div align="center">
+  <!---->
+</div>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=taanveer22&theme=neon" alt="taanveer22 contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=taanveer22&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F125088986%3Fu%3Dee2e82a0ff2654b9f9181e184929fb2049391008%26v%3D4" alt="taanveer22 social visual" />
-</p>
-
-</details>
+<p align="center"><sub>Md. Taanveer Islam | Paranoid Programmer </p>
